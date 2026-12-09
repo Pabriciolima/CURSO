@@ -11,7 +11,7 @@
 </head>
 <body>
   <div class="app">
-    <aside class="sidebar">
+    <aside class="sidebar" id="course-sidebar" aria-label="Navegação da formação"><button type="button" class="mobile-close" aria-label="Fechar menu">×</button>
       <a class="brand" href="#inicio"><span class="brand-mark">✦</span><span>AGENT<span class="accent">LAB</span><small>ACADEMY</small></span></a>
       <div class="sidebar-label">SUA FORMAÇÃO</div>
       <div class="course-name">Engenharia de Agentes de IA <span>Do zero ao avançado</span></div>
@@ -21,11 +21,11 @@
       <nav id="module-navigation" aria-label="Módulos do curso"></nav>
       <div class="sidebar-bottom"><span class="status-dot"></span> Progresso local e sincronização por conta</div><details style="margin-top:12px;font-size:12px"><summary style="cursor:pointer;padding:8px 0;color:#94a3b8">⚙ Configurações da conta</summary><section style="margin:12px 0"><form id="sync-form" style="display:grid;gap:8px"><input name="email" type="email" placeholder="Seu e-mail" aria-label="E-mail" required style="width:100%;padding:10px;font-size:16px"><input name="password" type="password" placeholder="Senha (mín. 8 caracteres)" aria-label="Senha" minlength="8" required style="width:100%;padding:10px;font-size:16px"><button class="btn" type="submit">Entrar</button><button class="btn secondary" type="submit" value="signup">Criar conta</button></form><button class="btn secondary" id="sync-out" hidden>Sair</button><p id="sync-status" role="status" style="font-size:12px;overflow-wrap:anywhere">Conectando…</p></section></details>
     </aside>
-    <main class="content">
-      <header class="topbar"><div class="breadcrumbs">ACADEMY <span>/</span> <span id="breadcrumb-current">Visão geral</span></div><div class="topright"><span class="pill">120H DE FORMAÇÃO</span><span class="avatar">PL</span></div></header>
-      <div class="page" id="page" aria-live="polite"></div>
+    <button class="mobile-backdrop" type="button" tabindex="-1" aria-label="Fechar menu" hidden></button><main class="content" id="course-main">
+      <header class="topbar"><button type="button" class="mobile-menu" aria-label="Abrir menu de módulos" aria-controls="course-sidebar" aria-expanded="false"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button><div class="breadcrumbs">ACADEMY <span>/</span> <span id="breadcrumb-current">Visão geral</span></div><div class="topright"><span class="pill">120H DE FORMAÇÃO</span><span class="avatar">PL</span></div></header>
+      <div class="page" id="page" tabindex="-1" aria-live="polite"></div>
       <footer>AGENTLAB ACADEMY • FORMAÇÃO INDEPENDENTE EM ENGENHARIA DE AGENTES DE IA</footer>
-    </main>
+    <nav class="mobile-dock" aria-label="Atalhos do curso"><a href="#inicio" data-dock="home"><span aria-hidden="true">⌂</span>Início</a><button type="button" data-dock="modules"><span aria-hidden="true">☷</span>Módulos</button><button type="button" data-dock="account"><span aria-hidden="true">⚙</span>Conta</button></nav></main>
   </div>
   <script src="python-lessons.js" defer></script>
   <script src="sql-lessons.js" defer></script>
