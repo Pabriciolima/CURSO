@@ -3,7 +3,7 @@
   const status = document.getElementById('sync-status');
   const form = document.getElementById('sync-form');
   const out = document.getElementById('sync-out');
-  const done = ['completed', 'pythonDone', 'sqlDone', 'apiDone', 'agentDone', 'crewDone'];
+  const done = ['completed', 'pythonDone', 'sqlDone', 'apiDone', 'agentDone', 'crewDone','mcpDone'];
   const object = v => v && typeof v === 'object' && !Array.isArray(v) ? v : {};
   const list = v => Array.isArray(v) ? v.filter(x => typeof x === 'string' || Number.isInteger(x)) : [];
   const empty = () => ({add: {}, remove: {}, answers: {}, set: {}});
